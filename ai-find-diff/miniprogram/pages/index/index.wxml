@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="header">
+    <view class="title">🔍 AI 找茬</view>
+    <view class="desc">两段文字，一个字不同</view>
+    <view class="desc">找到它，点它</view>
+  </view>
+
+  <view class="record-card">
+    <view class="record-icon">🏆</view>
+    <view class="record-label">最高纪录</view>
+    <view class="record-value">第 {{bestLevel}} 关</view>
+  </view>
+
+  <button class="start-btn" bindtap="startGame">
+    <view class="btn-icon">🎮</view>
+    <view class="btn-text">开始游戏</view>
+  </button>
+
+  <view class="bottom-bar">
+    <view class="bottom-item" bindtap="showRank">
+      <text>📊</text>
+      <text>排行榜</text>
+    </view>
+    <view class="bottom-item" bindtap="showRules">
+      <text>⚙️</text>
+      <text>规则</text>
+    </view>
+  </view>
+
+  <view class="modal-mask" wx:if="{{showModal}}" bindtap="hideModal">
+    <view class="modal-content" catchtap>
+      <view class="modal-title">{{modalTitle}}</view>
+      <view class="modal-body">{{modalContent}}</view>
+      <button class="modal-btn" bindtap="hideModal">知道了</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,98 @@
+.container {
+  padding: 30rpx;
+  background-color: #1a1a2e;
+  min-height: 100vh;
+  transition: background-color 0.3s;
+}
+
+.flash-red {
+  background-color: rgba(255, 0, 0, 0.2);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 30rpx;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16rpx;
+  margin-bottom: 40rpx;
+}
+
+.level {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.timer {
+  font-size: 32rpx;
+  color: #fff;
+}
+
+.text-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.1);
+}
+
+.text-content {
+  display: flex;
+  flex-wrap: wrap;
+  line-height: 1.8;
+}
+
+.char {
+  font-size: 34rpx;
+  color: #fff;
+  padding: 4rpx 2rpx;
+  transition: all 0.2s;
+}
+
+.char:active {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 4rpx;
+}
+
+.diff-char {
+  color: #4ade80;
+  font-weight: bold;
+  background-color: rgba(74, 222, 128, 0.2);
+  border-radius: 4rpx;
+}
+
+.hint {
+  text-align: center;
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 30rpx;
+}
+
+.streak {
+  text-align: center;
+  font-size: 36rpx;
+  letter-spacing: 4rpx;
+}
+
+.toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 30rpx 60rpx;
+  border-radius: 16rpx;
+  font-size: 36rpx;
+  opacity: 0;
+  transition: all 0.3s;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}

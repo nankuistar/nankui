@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="result-card">
+    <view class="title">🎉 游戏结束</view>
+    
+    <view class="level-display">第 {{level}} 关</view>
+    
+    <view class="new-record" wx:if="{{isNewRecord}}">
+      <text>🏆 新纪录！</text>
+    </view>
+
+    <button class="btn share" open-type="share">
+      <text>📤 分享给好友</text>
+    </button>
+
+    <button class="btn replay" bindtap="replay">
+      <text>🔄 再来一次</text>
+    </button>
+
+    <view class="last-question" wx:if="{{diffA && diffB}}">
+      <view class="last-title">最后一道题：</view>
+      <view class="last-desc">你找到的差别是：</view>
+      <view class="diff-display">
+        <text class="diff-a">「{{diffA}}」</text>
+        <text class="diff-arrow">→</text>
+        <text class="diff-b">「{{diffB}}」</text>
+      </view>
+    </view>
+  </view>
+</view>
